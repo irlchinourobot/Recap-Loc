@@ -1,0 +1,37 @@
+# Python environments and editor files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Datasets and generated artifacts
+/data/
+/datasets/
+/outputs/
+/runs*/
+traj_plots*/
+*.npy
+*.npz
+*.csv
+*.png
+
+# Model weights and checkpoints
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+*.engine
+*.bin
+*.pkl
+*.h5
+*.hdf5
+*.tar
+
+# Logs and caches
+*.log
+*.tmp
+.cache/

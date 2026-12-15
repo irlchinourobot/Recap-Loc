@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "recaploc-icpram"
+version = "0.1.0"
+description = "Recap-Loc shared-ViT thermal localization method"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy",
+  "Pillow",
+  "matplotlib",
+  "tqdm",
+  "timm",
+  "torch",
+  "torchvision",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
